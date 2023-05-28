@@ -8,4 +8,4 @@
 * All quest rewards will scale to your player level except in the case where the zone level is capped at a certain point.
 
 ## Enhanced Crafting
-* [Crafting](https://github.com/Valkirie/rochenoire-issues/wiki/Crafting)
+* [Crafting](https://github.com/Heisen59/Rochenoire-server/wiki/Crafting)
