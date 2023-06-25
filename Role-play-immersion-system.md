@@ -1,0 +1,1 @@
+Through a Role Play buff, new effects can occur in specific zones.
