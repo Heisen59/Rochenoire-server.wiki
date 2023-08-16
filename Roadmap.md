@@ -9,7 +9,6 @@
 
 
 ## Items
-* Reduce number of items variation with 1 item every 3 levels (done)
 * Add Heroic loot (done)
 * Create a whole new set T1/T2/T2.5/T3 for warrior DPS / Shaman Enh / Drood Feral / paladin protec and ret ?
 
@@ -23,8 +22,6 @@
 
 ## Miscellaneous
 * Modify racial to less “game changing” spell so that player choose the race they play according to what they like instead of what they think is best for pve/pvp.
-* Change the way weapon skill ratings work. It is so powerful that talents like weapon expertise for rogue or item like Edgemaster's Handguards (https://classicdb.ch/?item=14551) were key talent or item to make some DPS in raid.
 
 ## Other
 * modify / add some custom GameTips through DBC
-* change lvl for dungeon through DBC ( LFGdongeons.dbc )
