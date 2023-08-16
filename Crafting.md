@@ -5,4 +5,4 @@
 
 ![](https://i.imgur.com/lF9AiPC.png)![](https://i.imgur.com/rGRjobm.png)
 
-> Do note that these items can also be scaled in level by visiting [The Black Market](https://github.com/Valkirie/rochenoire-issues/wiki/The-Black-Market)
+> Do note that these items can also be scaled in level by visiting [The Black Market](https://github.com/Heisen59/Rochenoire-server/wiki/The-Black-Market)
